@@ -5,11 +5,11 @@ export const serverInfo = {
   teleportWaitSeconds: 3,
   combatTeleportCooldownSeconds: 15,
   killsPerRank: 2,
-  maxTeamMembers: 10,
+  maxTeamMembers: 4,
   maxTeamAllies: 2,
   clearLagMinutes: 15,
-  overworldSize: 2500,
-  netherSize: 1500,
+  overworldSize: 5000,
+  netherSize: 2000,
 } as const;
 export const ranks = [
   { letter: 'F', name: 'Bronze', tone: 'bronze' },
