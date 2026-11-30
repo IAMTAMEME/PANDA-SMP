@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep this site as an index route with in-page anchors, as explicitly requested for smooth section navigation.
+- Keep provided numerical server rules and connection links in `src/lib/server-info.ts` and assert them in focused tests so content updates remain consistent.
+- Define visual styling and semantic color tokens in `src/styles.css`; use the shared Button for interactive actions to preserve a consistent design.
