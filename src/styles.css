@@ -82,8 +82,6 @@
 .info-strip span {display:flex;gap:9px;align-items:center;} .info-strip svg {width:16px;color:var(--primary);} .info-strip strong {color:var(--foreground);}
 .custom-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:15px;}
 .custom-grid .feature-card {padding:23px;} .custom-grid .feature-card h3 {font-size:14px;}
-.recipe {display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:13px;}
-.recipe span {background:var(--secondary);border:1px solid var(--border);padding:6px 2px;text-align:center;font-size:9px;color:var(--muted-foreground);}
 .rank-section {position:relative;overflow:hidden;background:linear-gradient(180deg,var(--background),color-mix(in oklch,var(--primary) 4%,var(--background)),var(--background));}
 .rank-track {display:grid;grid-template-columns:repeat(6,1fr);gap:20px;position:relative;margin:55px 0 40px;}
 .rank-track::before {content:'';position:absolute;top:44px;left:8%;right:8%;height:1px;background:var(--border);}
