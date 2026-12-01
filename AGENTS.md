@@ -33,3 +33,4 @@ use the editor.
 - Keep this site as an index route with in-page anchors, as explicitly requested for smooth section navigation.
 - Keep provided numerical server rules and connection links in `src/lib/server-info.ts` and assert them in focused tests so content updates remain consistent.
 - Define visual styling and semantic color tokens in `src/styles.css`; use the shared Button for interactive actions to preserve a consistent design.
+- Keep detailed server rules and policy values in `src/lib/server-rules.ts`, derived from `server-info.ts` where shared, with tests for every policy value.
